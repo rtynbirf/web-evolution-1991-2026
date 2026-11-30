@@ -1,9 +1,3 @@
-<div align="center">
-
-<a href="https://github.com/rtynbirf/web-evolution-1991-2026"><img src="banner.png" width="100%" alt="web-evolution-1991-2026 — штандарт мастерской в каноне ORNAMENTAL MYTHO-REALISM"></a>
-
-</div>
-
 <!--ФОРЖ:МУЗА:НАЧАЛО-->
 <div align="center">
   <img src="https://cdn.jsdelivr.net/gh/rtynbirf/web-evolution-1991-2026@main/repo-muse.svg" width="100%" alt="Муза web-evolution-1991-2026: мастерская РЕКА ВЕБА, кузня ПОЛИМАТ, раунд 12 · REVE=РЕВО" />
@@ -19,8 +13,20 @@
 
 | ФАЙЛОВ | ПАПОК | КОММИТОВ | ОБНОВЛЕНО | РЕЛИЗОВ |
 |---:|---:|---:|---|---:|
-| 54 | 8 | 65 | 2026-11-28 | 1 |
+| 59 | 11 | 79 | 2026-11-30 | 1 |
 <!--ФОРЖ:ПАСПОРТ:КОНЕЦ-->
+
+# web-evolution-1991-2026
+
+<div align="center">
+
+<a href="https://github.com/rtynbirf/web-evolution-1991-2026"><img src="banner.png" width="100%" alt="web-evolution-1991-2026 — штандарт мастерской в каноне ORNAMENTAL MYTHO-REALISM"></a>
+
+</div>
+
+
+
+
 
 # web-evolution-1991-2026
 
