@@ -1,0 +1,4 @@
+# CODEOWNERS тела «web-evolution-1991-2026» — владельцы обязательны к ревью
+# Замер М-26: 0 живых тел без CODEOWNERS.
+*       @rtynbirf
+/.github/  @rtynbirf
